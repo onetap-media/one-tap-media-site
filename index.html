@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>One Tap Media | Digital Growth</title>
 <meta name="description" content="One Tap Media helps businesses grow through digital marketing, social media and creative content.">
+<script src="https://www.paypal.com/sdk/js?client-id=BAA3aQuOMNNEH7yH8v74qZVwuPuhDJ130VERHFmCcxINArl19YUiMia1Bab19mZlIGXzHO2D_r2_rmdtj8&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif}
@@ -55,6 +56,11 @@ footer{padding:30px;text-align:center;color:#8b9ab5}
   <p>We are a digital marketing and social media agency focused on helping businesses communicate better, reach their audience and grow online.</p>
   <p>Our philosophy: Ideas. Creativity. Digital Growth.</p>
 </section>
+<section id="payment">
+  <h2>Pay Securely with PayPal</h2>
+  <p>Use our secure PayPal checkout to complete your payment. Please confirm your package and invoice amount with us before paying.</p>
+  <div id="paypal-container-8AZFZRXENMWHY"></div>
+</section>
 <section class="contact" id="contact">
   <h2>Let's Grow Together</h2>
   <p>Have a project in mind? Contact our team.</p>
@@ -62,5 +68,10 @@ footer{padding:30px;text-align:center;color:#8b9ab5}
 </section>
 </main>
 <footer>© 2026 One Tap Media. All rights reserved.</footer>
+<script>
+  paypal.HostedButtons({
+    hostedButtonId: "8AZFZRXENMWHY",
+  }).render("#paypal-container-8AZFZRXENMWHY");
+</script>
 </body>
 </html>
