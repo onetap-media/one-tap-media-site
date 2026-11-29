@@ -55,10 +55,61 @@ footer{background:#040812;border-color:rgba(180,210,255,.12)}
 @media(max-width:800px){.hero-content{grid-template-columns:1fr}.hero-side{position:absolute;right:-85px;top:110px;min-height:280px;width:300px;opacity:.5;z-index:-1}.hero-monogram{width:130px;height:130px;font-size:55px}.orbit{width:250px;height:250px}.orbit-two{width:320px;height:320px}.hero-copy{max-width:680px}.hero-proof{gap:12px}.hero.cinematic{min-height:820px;padding:150px 0 100px}}
 @media(max-width:580px){header{position:fixed}.nav{height:68px}.links{top:68px;background:rgba(5,10,21,.97);border-bottom:1px solid var(--line)}.hero.cinematic{min-height:800px;padding:125px 0 100px}.hero h1{font-size:clamp(46px,13vw,66px)}.hero .lead{font-size:15px}.hero-side{right:-135px;top:230px;opacity:.25}.hero-proof{flex-direction:column;margin-top:35px;gap:9px}.scroll-cue{bottom:18px}.social-icon{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero-video{display:none}}
+
+/* FUTURISTIC THEME — edit this block to adjust the look */
+:root{--bg:#030712;--panel:#081426;--text:#f4f9ff;--muted:#9fb2cb;--blue:#386bff;--cyan:#43f0e8;--line:rgba(91,214,255,.19);--max:1180px}
+body{background:#030712}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.17;background-image:radial-gradient(rgba(93,202,255,.55) .7px,transparent .7px);background-size:27px 27px}
+header{background:rgba(2,8,20,.68);border-bottom:1px solid rgba(67,240,232,.16);box-shadow:0 8px 35px rgba(0,0,0,.18)}
+header.scrolled{background:rgba(2,8,20,.96)}
+.brand b{border-radius:9px;box-shadow:0 0 18px rgba(67,240,232,.4),0 0 42px rgba(56,107,255,.25)}
+.links a:hover{color:var(--cyan)}
+.btn{background:linear-gradient(110deg,#2358ed,#0caaa9);box-shadow:0 0 25px rgba(44,159,255,.17);border-radius:7px}
+.btn.outline{background:rgba(5,15,31,.45);border-color:rgba(67,240,232,.38);box-shadow:none}
+.hero.cinematic{background:radial-gradient(ellipse at 75% 44%,#092e50 0,#07182f 32%,#030712 76%)}
+.hero-video{opacity:.42;filter:saturate(1.35) hue-rotate(8deg) contrast(1.12)}
+.hero-shade{background:linear-gradient(90deg,rgba(2,7,18,.94),rgba(3,12,27,.72) 52%,rgba(3,9,21,.3)),linear-gradient(0deg,#030712 0%,transparent 32%,rgba(2,8,20,.1))}
+.hero-gridlines{opacity:.22;background-size:54px 54px}
+.hero-kicker{color:var(--cyan)}
+.hero h1{font-size:clamp(48px,7.5vw,96px)}
+.gradient{background:linear-gradient(100deg,#fff 0%,#76d8ff 38%,#43f0e8 70%,#8e9aff 100%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-monogram{border-color:rgba(67,240,232,.68);box-shadow:0 0 25px rgba(67,240,232,.18),0 0 100px rgba(42,111,255,.28),inset 0 0 50px rgba(67,240,232,.14)}
+.orbit{border-color:rgba(67,240,232,.33);box-shadow:0 0 25px rgba(67,240,232,.07)}
+section:not(.hero){background:linear-gradient(180deg,#030712,#061020 50%,#030712)}
+.card{background:linear-gradient(145deg,rgba(8,27,49,.94),rgba(5,14,29,.97));border-color:rgba(79,194,255,.18);border-radius:10px}
+.card:hover{border-color:rgba(67,240,232,.55);box-shadow:0 18px 55px rgba(0,175,220,.1),0 0 0 1px rgba(67,240,232,.08)}
+.featured{border-color:rgba(67,240,232,.72);box-shadow:0 0 38px rgba(67,240,232,.1)}
+.label{background:var(--cyan)}
+.symbol{color:var(--cyan);text-shadow:0 0 18px rgba(67,240,232,.45)}
+.notice{background:rgba(13,69,89,.2);border-color:rgba(67,240,232,.28)}
+.motion-showcase{overflow:hidden}
+.showcase-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:17px;align-items:stretch}
+.showcase-card{overflow:hidden;border:1px solid rgba(85,200,255,.2);border-radius:12px;background:linear-gradient(145deg,#0a1a31,#050c19);transition:transform .3s,border-color .3s,box-shadow .3s}
+.showcase-card:hover{transform:translateY(-6px);border-color:rgba(67,240,232,.65);box-shadow:0 20px 55px rgba(0,0,0,.35),0 0 30px rgba(67,240,232,.08)}
+.showcase-media{height:260px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 50%,#164f75,#071426 65%,#030712)}
+.showcase-wide .showcase-media{height:320px}
+.showcase-media video{width:100%;height:100%;object-fit:cover;opacity:.72;filter:saturate(1.3) hue-rotate(8deg)}
+.media-overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(2,8,19,.8),transparent 55%),linear-gradient(110deg,rgba(0,14,35,.2),rgba(0,220,220,.08))}
+.media-tag{position:absolute;top:17px;left:17px;color:#a8faff;font-size:9px;letter-spacing:.18em;font-weight:800}
+.play-mark{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:48px;height:48px;border:1px solid rgba(143,248,255,.7);border-radius:50%;display:grid;place-items:center;color:#d9ffff;background:rgba(4,19,35,.35);font-size:13px;box-shadow:0 0 28px rgba(67,240,232,.22)}
+.showcase-caption{padding:17px 18px;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.showcase-caption h3{margin:0 0 5px;font-size:16px}.showcase-caption p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+.caption-index{color:var(--cyan);font-size:11px;letter-spacing:.12em}
+.showcase-note{font-size:11px;color:#8295af;margin-top:16px}
+.visual-motion{display:grid;place-items:center;isolation:isolate}
+.motion-orb{position:absolute;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c3ffff,#31d8d0 16%,#1762bd 50%,#07142a 72%);box-shadow:0 0 45px rgba(42,203,255,.4);animation:orbFloat 6s ease-in-out infinite}
+.motion-ring{position:absolute;width:205px;height:205px;border:1px solid rgba(77,244,238,.65);border-radius:50%;transform:rotateX(65deg);box-shadow:0 0 22px rgba(67,240,232,.14);animation:ringSpin 12s linear infinite}
+.motion-copy{position:relative;z-index:1;text-align:center;font-size:12px;letter-spacing:.25em;color:#d8ffff;text-shadow:0 0 20px #24c9e8;line-height:1.8}
+.motion-copy b{font-size:16px;color:var(--cyan)}
+@keyframes orbFloat{0%,100%{transform:translateY(0) scale(.96)}50%{transform:translateY(-12px) scale(1.04)}}
+@keyframes ringSpin{to{transform:rotateX(65deg) rotateZ(360deg)}}
+@media(max-width:900px){.showcase-grid{grid-template-columns:1fr 1fr}.showcase-wide{grid-column:1/-1}.showcase-wide .showcase-media{height:280px}}
+@media(max-width:580px){.showcase-grid{grid-template-columns:1fr}.showcase-wide{grid-column:auto}.showcase-media,.showcase-wide .showcase-media{height:230px}.hero-gridlines{background-size:38px 38px}.hero-monogram{border-color:rgba(67,240,232,.5)}}
+@media(prefers-reduced-motion:reduce){.showcase-card,.motion-orb,.motion-ring{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home"><b>1T</b>ONE TAP MEDIA</a><button class="menu" id="menu" aria-expanded="false" aria-label="Toggle navigation">☰</button><nav class="links" id="links"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav><div class="social-links" aria-label="Social media"><a class="social-icon" href="https://www.instagram.com/1_tap_media/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7zm5 2.3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2.2a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6zm5.8-3.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/></svg></a><a class="social-icon" href="https://www.linkedin.com/company/1one-tap-media" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3V9zm6.2 0h3.6v1.6h.1A4 4 0 0 1 16.8 8c3.9 0 4.6 2.5 4.6 5.8V21h-3.8v-6.4c0-1.5 0-3.5-2.1-3.5s-2.4 1.6-2.4 3.4V21H9.5V9z"/></svg></a></div><a class="btn navCta" href="https://wa.me/919370929725" target="_blank" rel="noopener">Let's talk ↗</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home"><b>1T</b>ONE TAP MEDIA</a><button class="menu" id="menu" aria-expanded="false" aria-label="Toggle navigation">☰</button><nav class="links" id="links"><a href="#services">Services</a><a href="#showreel">Showreel</a><a href="#pricing">Pricing</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav><div class="social-links" aria-label="Social media"><a class="social-icon" href="https://www.instagram.com/1_tap_media/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7zm5 2.3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2.2a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6zm5.8-3.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/></svg></a><a class="social-icon" href="https://www.linkedin.com/company/1one-tap-media" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4zM3.3 9h3.8v12H3.3V9zm6.2 0h3.6v1.6h.1A4 4 0 0 1 16.8 8c3.9 0 4.6 2.5 4.6 5.8V21h-3.8v-6.4c0-1.5 0-3.5-2.1-3.5s-2.4 1.6-2.4 3.4V21H9.5V9z"/></svg></a></div><a class="btn navCta" href="https://wa.me/919370929725" target="_blank" rel="noopener">Let's talk ↗</a></div></header>
 <main>
 <section class="hero cinematic" id="home">
 <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/videos/34406564/free-video-34406564.jpg?auto=compress&cs=tinysrgb&w=1920">
@@ -74,6 +125,14 @@ footer{background:#040812;border-color:rgba(180,210,255,.12)}
 <div class="hero-proof"><span>01 / CREATIVE STRATEGY</span><span>02 / CONTENT THAT CONNECTS</span><span>03 / MEASURABLE PROGRESS</span></div>
 </div><div class="hero-side"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-monogram">1<span>T</span></div><div class="hero-side-caption">ONE TAP MEDIA <i>—</i> IDEAS. CREATIVITY. DIGITAL GROWTH.</div></div></div>
 <a class="scroll-cue" href="#services"><span></span> SCROLL TO EXPLORE</a></section>
+<section class="motion-showcase" id="showreel"><div class="wrap">
+<div class="head"><div class="eyebrow">Motion lab / Visual direction</div><h2>Ideas don't sit still. <span class="gradient">Neither should your content.</span></h2><p>A glimpse of the visual energy and short-form storytelling we can bring to a brand's social presence.</p></div>
+<div class="showcase-grid">
+<article class="showcase-card showcase-wide"><div class="showcase-media"><video autoplay muted loop playsinline preload="none" poster="https://images.pexels.com/videos/34406564/free-video-34406564.jpg?auto=compress&cs=tinysrgb&w=1200"><source src="https://videos.pexels.com/video-files/34406564/34406564-hd_1920_1080_30fps.mp4" type="video/mp4"></video><div class="media-overlay"></div><span class="media-tag">01 / BRAND ENERGY</span><span class="play-mark">▶</span></div><div class="showcase-caption"><div><h3>Make the first second count.</h3><p>Bold visual direction for attention-grabbing short-form content.</p></div><span class="caption-index">01</span></div></article>
+<article class="showcase-card"><div class="showcase-media vertical-media"><video autoplay muted loop playsinline preload="none" poster="https://images.pexels.com/videos/34406564/free-video-34406564.jpg?auto=compress&cs=tinysrgb&w=900"><source src="https://videos.pexels.com/video-files/34406564/34406564-hd_1920_1080_30fps.mp4" type="video/mp4"></video><div class="media-overlay"></div><span class="media-tag">02 / SOCIAL STORIES</span><span class="play-mark">▶</span></div><div class="showcase-caption"><div><h3>Built for the scroll.</h3><p>Vertical-first storytelling for social platforms.</p></div><span class="caption-index">02</span></div></article>
+<article class="showcase-card"><div class="showcase-media vertical-media visual-motion"><div class="motion-orb"></div><div class="motion-ring"></div><div class="motion-copy">IDEAS<br><b>IN MOTION</b></div><div class="media-overlay"></div><span class="media-tag">03 / CREATIVE CONCEPT</span></div><div class="showcase-caption"><div><h3>Distinctive by design.</h3><p>Graphic-led motion concepts shaped around your brand identity.</p></div><span class="caption-index">03</span></div></article>
+</div><p class="showcase-note">Visual demonstrations for design direction only. These are not presented as client projects or campaign results.</p>
+</div></section>
 <section id="services"><div class="wrap"><div class="head"><div class="eyebrow">What we do</div><h2>Instagram support, from strategy to insights.</h2><p>Save time and bring consistency to your Instagram marketing with services tailored to your business.</p></div><div class="grid">
 <article class="card"><div class="symbol">◎</div><h3>Account optimization</h3><p>Profile review, bio improvements, brand presentation and account management support.</p></article>
 <article class="card"><div class="symbol">✦</div><h3>Content creation</h3><p>Creative posts, carousels, Reels, captions and a consistent content calendar.</p></article>
