@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+
+Sitemap: https://one-tap-media-site.contact-1tapmedia.workers.dev/sitemap.xml
